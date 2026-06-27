@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Defensible Grading & Pay Transparency Playbook | Pelayo OS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <button class="menu-toggle" id="menuToggle" onclick="toggleSidebar()">&#9776; Menu</button>
+  <div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+
+  <div class="page-wrapper">
+    <!-- Sidebar / TOC -->
+    <nav class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="logo">Pelayo OS</div>
+        <h1>Defensible Grading &amp; Pay Transparency Playbook</h1>
+        <div class="version">v7 | Pelayo OS</div>
+      </div>
+      <a href="defensible_grading_playbook.docx" class="download-btn" download>&#11015; Download .docx</a>
+      <div class="toc-title">Table of Contents</div>
+      <ul class="toc" id="toc">
+        <li><a href="#overview" class="toc-h2">Overview</a></li>
+        <li><a href="#skill1" class="toc-h2">Skill 1: Regulatory Compliance</a></li>
+        <li><a href="#skill1-patterns" class="toc-h3">Key Patterns</a></li>
+        <li><a href="#skill2" class="toc-h2">Skill 2: Job Architecture</a></li>
+        <li><a href="#skill2-patterns" class="toc-h3">Key Patterns</a></li>
+        <li><a href="#skill3" class="toc-h2">Skill 3: Point-Factor Evaluation</a></li>
+        <li><a href="#skill3-patterns" class="toc-h3">Key Patterns</a></li>
+        <li><a href="#skill4" class="toc-h2">Skill 4: AI-Augmented Grading</a></li>
+        <li><a href="#skill4-patterns" class="toc-h3">Key Patterns</a></li>
+        <li><a href="#skill5" class="toc-h2">Skill 5: Pay Transparency &amp; Equity</a></li>
+        <li><a href="#skill5-patterns" class="toc-h3">Key Patterns</a></li>
+        <li><a href="#skill6" class="toc-h2">Skill 6: Taxonomy &amp; Skills</a></li>
+        <li><a href="#skill6-patterns" class="toc-h3">Key Patterns</a></li>
+        <li><a href="#skill7" class="toc-h2">Skill 7: Audit Trail</a></li>
+        <li><a href="#skill7-patterns" class="toc-h3">Key Patterns</a></li>
+        <li><a href="#skill8" class="toc-h2">Skill 8: Implementation</a></li>
+        <li><a href="#skill8-patterns" class="toc-h3">Key Patterns</a></li>
+        <li><a href="#workflow" class="toc-h2">8-Step Workflow</a></li>
+        <li><a href="#connections" class="toc-h2">How Skills Connect</a></li>
+        <li><a href="#when-to-use" class="toc-h2">When to Use</a></li>
+        <li><a href="#sources" class="toc-h2">Sources &amp; Anchors</a></li>
+      </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Header -->
+      <header class="doc-header">
+        <h1>Defensible Grading &amp; Pay Transparency Playbook</h1>
+        <p class="subtitle">How to Build an EUPTD-Compliant, AI-Augmented Job Evaluation System That Survives Regulatory Scrutiny</p>
+        <p class="meta"><strong>Audience:</strong> HR leaders, compensation specialists, product teams building grading and pay transparency systems, RegTech practitioners</p>
+        <p class="meta"><strong>Version:</strong> v7 | Pelayo OS</p>
+      </header>
+
+      <!-- Overview -->
+      <section id="overview">
+        <div class="core-promise">
+          <strong>Core promise:</strong> This playbook delivers eight operational skill categories plus a reusable operating system workflow for building job evaluation and grading systems that satisfy the EU Pay Transparency Directive (EUPTD) 2023/970 and the AI Act 2024/1689. Each skill contains concrete, repeatable patterns &mdash; not theory &mdash; that practitioners can apply immediately. The operating system ties the skills together into an end-to-end workflow: <strong>discover, evaluate, grade, validate, document, disclose, audit, scale</strong>. The philosophy is behavioural design, not compliance exercise: a grading system that produces a grade is an administrative tool; a grading system that prevents pay equity damage before it occurs is a compensation philosophy (Sokolova, 2026). They share a name. They are not the same thing.
+        </div>
+      </section>
+
+      <!-- Skill 1 -->
+      <section id="skill1">
+        <h2>Skill 1: Regulatory Compliance Architecture</h2>
+        <div class="skill-header">
+          <p><strong>What it does:</strong> Maps every component of the grading system against binding regulatory requirements &mdash; the EUPTD's four mandatory evaluation criteria and the AI Act's high-risk system obligations &mdash; before any job evaluation begins.</p>
+          <p><strong>The system:</strong> AI surfaces regulatory text, tracks obligation-to-feature traceability, and flags gaps. Human compliance and legal experts interpret applicability, make scope judgments, and sign off on architectural decisions. The output is a live compliance matrix that evolves with the system.</p>
+        </div>
+
+        <h3 id="skill1-patterns">Key Patterns</h3>
+
+        <div class="pattern-block">
+          <h4>The Four-Criteria Check &mdash; 10 min.</h4>
+          <p>Map every grading system design decision against EUPTD art. 4's four mandatory criteria: <strong>skills, effort, responsibility, and working conditions</strong>. Before any factor is weighted or any job is scored, verify that all four criteria are represented, explicitly, in the evaluation model. No missing criterion = no compliance gap.</p>
+        </div>
+
+        <div class="pattern-block">
+          <h4>Reproducibility as Feature &mdash; 2-4 weeks pilot; 30 min. analysis</h4>
+          <p>EUPTD art. 4 requires job evaluation to be reproducible. Treat reproducibility as a system feature, not a side effect. Run a pilot with multiple independent raters evaluating the same jobs. Compute Cohen's kappa (inter-rater reliability) from that pilot &mdash; 30 min. for setup and calculation once pilot data is collected. The full pilot cycle: 2-4 weeks. The kappa score becomes direct compliance evidence &mdash; a quantified reproducibility metric you can present to auditors, works councils, or tribunals.</p>
+        </div>
+
+        <div class="pattern-block">
+          <h4>Provider vs Deployer Firewall &mdash; 1-2 hours</h4>
+          <p>The AI Act 2024/1689 Annex III point 4 classifies AI systems used in HR (including recruitment, grading, and pay-setting) as high-risk systems from 2 August 2026. A critical distinction exists between the <em>provider</em> (the entity that develops or markets the AI system) and the <em>deployer</em> (the organization that uses it). The deployer must maintain: (a) logs of AI-assisted decisions, (b) evidence of human oversight, (c) records of AI performance monitoring, and (d) documentation of known limitations and failure modes. Build a firewall in your operating procedures: know exactly which obligations the provider fulfills and which remain your responsibility as deployer. Never assume the provider handles compliance for you.</p>
+        </div>
+
+        <div class="pattern-block">
+          <h4>Gender Neutrality Audit &mdash; 2-4 hours</h4>
+          <p>Review factor definitions and scoring scales for gender-coded language. Check that soft skills, interpersonal competencies, and care-oriented responsibilities are not systematically undervalued relative to technical or leadership competencies. Audit the historical pay data used to calibrate grade-to-pay bands: if past pay discriminated, the AI will perpetuate it unless you intervene.</p>
+        </div>
+
+        <div class="pattern-block">
+          <h4>The Clawback-Proof Design Principle &mdash; 30 min. assessment</h4>
+          <p>Executive compensation trends show clawback windows expanding from 3 to 5-7 years, covering AI governance failures, reputational harm, and ESG failures (Sokolova, 2026; Farient Advisors, 2026; ISS/Harvard Law CGI, 2024). Design your grading system assuming every decision may be challenged with a 5-7 year delay. Do not build for today's minimum regulatory requirement. Build for the maximum risk horizon &mdash; because clawback trends show that is where the market is heading (93% S&amp;P 500 adoption, European convergence via Glass Lewis 2025 guidance). A grade assigned in 2026 may be questioned in 2033. The log must be readable in 2033.</p>
+        </div>
+
+        <div class="pattern-block">
+          <h4>The Digital Rulebook Stack &mdash; 1-2 hours</h4>
+          <p>Your grading system does not operate in a regulatory vacuum. The EU Digital Rulebook sets mandatory minimums across six pillars: <strong>GDPR</strong> (data protection), <strong>DSA</strong> (platform accountability), <strong>CRA</strong> (cybersecurity), <strong>EAA</strong> (accessibility), <strong>EUDI</strong> (digital identity), and <strong>NIS2</strong> (cybersecurity for providers). For grading systems, three are immediately relevant: <strong>GDPR</strong> &mdash; employee grade and pay data are personal data, often sensitive; pseudonymize before sharing or exporting. <strong>EAA</strong> &mdash; the grading interface must meet WCAG 2.1 Level AA accessibility standards; an interface evaluators cannot access is not reproducible. <strong>CRA</strong> &mdash; grading software marketed in the EU must meet cybersecurity requirements from 2027. Map your system against all three before launch. The Digital Rulebook is not optional background &mdash; it defines the minimum viable compliance floor.</p>
+        </div>
+
+        <div class="pattern-block">
+          <h4>The Interoperability Readiness Pattern &mdash; 2-4 hours assessment; 15 min. quarterly review</h4>
+          <p>Design the system assuming that pay transparency data will eventually need to be interoperable across EU Member States. The Interoperable Europe Act (2024) and the IOPEU Monitoring framework (EC portal) establish the infrastructure through which the European Commission monitors compliance with digital directives &mdash; including EUPTD. Use open standards: ESCO for skills, ISCO-08 for occupations, SFIA for IT competencies. Export reports in structured formats (JSON/XML with taxonomy codes), not only PDF. Monitor the IOPEU Monitoring portal for emerging EUPTD reporting standards. When harmonized EU reporting formats appear, your system must adapt without restructuring the data model.</p>
+        </div>
+
+        <div class="pattern-block">
+          <h4>People Analytics for Compliance AND Performance &mdash; 30 min. framing exercise</h4>
+          <p>McKinsey (2017) found that sophisticated people analytics correlates with 275 basis points higher gross margin. Playbook adds the compliance dimension: the same analytical data &mdash; Cohen's kappa, pay gap metrics, skill demand forecasting, crosswalk currency, override patterns &mdash; serves <strong>both</strong> performance optimization and regulatory defensibility simultaneously. One investment, two returns: better talent decisions (McKinsey's performance argument) and audit-proof compliance (EUPTD + AI Act argument). When building the business case, do not frame the system as a compliance-only cost. Frame it as a <strong>strategic HR asset that also satisfies the regulator</strong>. The CFO hears one investment with dual ROI; the CLO hears defensibility; the CHRO hears people analytics that actually works.</p>
+        </div>
+
+        <div class="pattern-block">
+          <h4>EIF Umbrella Alignment &mdash; 2-4 hours</h4>
+          <p>The European Interoperability Framework (EIF, 2017, revision underway) provides the overarching reference architecture that connects EUPTD, AI Act, and IOPEU Monitoring into one coherent system. The EIF defines four interoperability layers: Legal (EUPTD + AI Act), Organizational (your 8-step grading workflow), Semantic (ESCO + ISCO-08 + SFIA), and Technical (open APIs and structured data exports). The EIF also anchors 12 principles including transparency, openness, reusability, and data portability &mdash; all of which apply to grading systems. When the EIF revision publishes, review your architecture against the updated recommendations. Treat EIF as the "upper framework" that gives EUPTD and AI Act a common architectural language.</p>
+        </div>
+      </section>
+
+      <hr>
+
+      <!-- Skill 2 -->
+      <section id="skill2">
+        <h2>Skill 2: Job Architecture Design</h2>
+        <div class="skill-header">
+          <p><strong>What it does:</strong> Establishes the structural foundation &mdash; role families, career pathways, and a unified taxonomy &mdash; that every downstream grading and pay decision depends on.</p>
+          <p><strong>The system:</strong> AI accelerates taxonomy alignment and career-pathway generation from competency data. Human job architects make final structure decisions, resolve edge cases (hybrid roles, emerging functions), and validate against organizational reality.</p>
+        </div>
+
+        <h3 id="skill2-patterns">Key Patterns</h3>
+
+        <div class="pattern-block">
+          <h4>ESCO as Foundation Layer &mdash; 10-15 min. per role</h4>
+          <p>Anchor every role family in ISCO-08/ESCO codes. ESCO provides 13,900 skills and 3,000+ occupations as a multilingual, publicly maintained reference taxonomy. When a new role emerges, map it to the closest ESCO occupation first, then document deviations. This gives regulators, auditors, and internal stakeholders a common, non-proprietary reference point.</p>
+        </div>
+
+        <div class="pattern-block">
+          <h4>The Role-Competency Matrix &mdash; 1-2 hours initial build; 10 min. per role update</h4>
+          <p>Map every role to SFIA competencies (128 competencies across seven levels of responsibility). The matrix becomes the single source of truth: rows are roles, columns are competencies, cells contain expected proficiency levels. Grading later uses this matrix as input &mdash; no role is evaluated in isolation from its competency profile.</p>
+        </div>
+
+        <div class="pattern-block">
+          <h4>Career Pathway Mapping &mdash; 2-4 hours</h4>
+          <p>Design horizontal and vertical progression paths. Vertical: individual contributor to senior expert to principal. Horizontal: lateral moves across functions where competency overlap exists. Pathways are not aspirational documents &mdash; they are structural inputs to grade boundaries. A principal engineer and a senior director may sit at the same grade if their evaluated scores converge.</p>
+        </div>
+
+        <div class="pattern-block">
+          <h4>Single Language of Roles &mdash; 30-60 min. for taxonomy definition; 5 min. per role review</h4>
+          <p>Unify job titles across the organization. Two different business units calling similar roles "Senior Analyst" and "Lead Specialist" introduces grading inconsistency and pay equity risk. Define a controlled title taxonomy: {Career Level} + {Function} + {Discipline}. Apply it globally, allow exceptions only with documented rationale.</p>
+        </div>
+      </section>
+
+      <hr>
+
+      <!-- Skill 3 -->
+      <section id="skill3">
+        <h2>Skill 3: Point-Factor Evaluation</h2>
+        <div class="skill-header">
+          <p><strong>What it does:</strong> Applies a structured, points-based scoring system to jobs using compensable factors that directly correspond to EUPTD criteria &mdash; producing defensible, comparable grade assignments.</p>
+          <p><strong>The system:</strong> AI calculates scores from structured inputs, flags anomalies, and generates factor narratives. Human evaluators assess jobs, apply judgment to edge cases, and own the final score assignment.</p>
+        </div>
+
+        <h3 id="skill3-patterns">Key Patterns</h3>
+
+        <div class="pattern-block">
+          <h4>One Four, Two Sources &mdash; 5-10 min. verification</h4>
+          <p>WorldatWork's Certified Compensation Professional (CCP) curriculum teaches four compensable factors as the standard for defensible and consistent job evaluation: skill, effort, responsibility, and working conditions. These four factors map directly to EUPTD art. 4's four mandatory criteria. Same four elements. Two sources: one methodological (WorldatWork), one legal (EUPTD). This convergence is the compliance anchor &mdash; when challenged, you can demonstrate that your evaluation method follows established professional practice <em>and</em> satisfies legal requirements simultaneously.</p>
+        </div>
+
+        <div class="pattern-block">
+          <h4>Factor Weight Calibration &mdash; 1-2 hours; 15 min. per sensitivity test</h4>
+          <p>Set factor weights through a structured process, not by default. Common approach: start with equal weights (25% each), then adjust based on organizational strategy. A knowledge-intensive firm may increase the weight on skills; a manufacturing operation may increase working conditions. Document the rationale. Test sensitivity: if you change a weight by 5%, how many jobs change grade? If the answer is "many," your system is unstable &mdash; refine the factor definitions before finalizing weights.</p>
+        </div>
+
+        <div class="pattern-block">
+          <h4>Scale Design &mdash; 30-60 min. per scale (5-point); 2-4 hours for full factor set</h4>
+          <p>Use 5-point or 7-point scales with behavioral anchors at each level. A 5-point scale is easier to calibrate across raters; a 7-point scale offers more granularity but increases calibration difficulty. Behavioral anchors are critical: level 3 on "Technical Knowledge" is not "moderate" &mdash; it is a concrete description of what a person at that level knows and does. Write anchors before scoring begins. Train raters on the anchors, not just the numbers.</p>
+        </div>
+
+        <div class="pattern-block">
+          <h4>The Defensibility Test &mdash; 10-15 min. per job evaluation</h4>
+          <p>Before finalizing any scoring outcome, ask: "Would this survive a tribunal?" The test has three parts: (1) Can an independent expert replicate the score using our documented factor definitions and anchors? (2) Is the scoring free from gender-coded or otherwise biased language? (3) Can we explain why Job A scored higher than Job B in a way that a non-specialist judge or juror would understand? If any answer is no, rework the evaluation until all three are yes.</p>
+        </div>
+      </section>
+
+      <hr>
+
+      <!-- Skill 4 -->
+      <section id="skill4">
+        <h2>Skill 4: AI-Augmented Grading</h2>
+        <div class="skill-header">
+          <p><strong>What it does:</strong> Integrates large language models and automated systems into the grading workflow to accelerate evaluation, enrich job documentation, and extract competencies &mdash; while maintaining human accountability and regulatory compliance.</p>
+          <p><strong>The system:</strong> AI proposes scores, generates job descriptions, extracts competencies from process documents, and computes reliability statistics. Human graders confirm, override, or correct every AI proposal. The interaction is logged and versioned.</p>
+        </div>
+
+        <h3 id="skill4-patterns">Key Patterns</h3>
+
+        <div class="pattern-block">
+          <h4>Human-in-the-Loop Grading &mdash; 5-10 min. per job (human review of AI proposal)</h4>
+          <p>AI proposes an initial grade based on job description text, competency profile, and factor analysis. A human evaluator reviews the proposal, accepts it, modifies it, or rejects it. Every action &mdash; accept, modify, reject &mdash; is logged with a timestamp, the AI's proposal, the human's final decision, and a reason. This log is not optional; under the AI Act high-risk system obligations, deployers must maintain records of AI-assisted decisions and human oversight. The pattern: AI proposes, human confirms, log records.</p>
+        </div>
+
+        <div class="pattern-block">
+          <h4>Accessibility-by-Design &mdash; 2-4 hours initial audit; 30 min. per fix cycle</h4>
+          <p>The European Accessibility Act (EAA) requires digital products and services to meet strict accessibility minimums. The grading interface &mdash; where evaluators score jobs, where employees view their grades, where managers request reviews &mdash; must conform to WCAG 2.1 Level AA. This is not a feature to add later; it is a design constraint from day one. Test with screen readers, keyboard-only navigation, and color-blindness simulators. A grading tool that some evaluators cannot use introduces bias into the evaluation process &mdash; and a biased process is not reproducible under EUPTD art. 4. Accessibility is a compliance issue, not a usability bonus.</p>
+        </div>
+
+        <div class="pattern-block">
+          <h4>LLM Job Description Generation &mdash; 60 sec. AI generation; 5-10 min. human review per job</h4>
+          <p>Generate job descriptions from a competency profile plus factor analysis. Input: the Role-Competency Matrix row for a position, the ESCO occupation description, and the factor-level requirements. Output: a structured job description aligned to the grading system. Human editors review for organizational specificity and cultural fit. This ensures job descriptions are consistent with the grading logic rather than drifting out of alignment.</p>
+        </div>
+
+        <div class="pattern-block">
+          <h4>Competency Extraction from Process Docs &mdash; 10-20 min. per document (LLM extraction + human validation)</h4>
+          <p>Feed standard operating procedures, project documentation, and role-specific process materials to an LLM. The LLM extracts competencies implied by the work described &mdash; a pattern demonstrated by Solmaz et al. (2026) in the context of automated competency identification. Human SMEs validate the extracted competencies against the SFIA framework and the organization's Role-Competency Matrix. This closes the gap between documented process and actual job requirements.</p>
+        </div>
+
+        <div class="pattern-block">
+          <h4>From 60% to 40%: Grading as Operational Liberation &mdash; 30 min. framing exercise</h4>
+          <p>Typical HR organizations spend 60% of their time on transactional work (McKinsey, 2017); top-quartile HR spends less than 40%. Manual point-factor job evaluation is part of that 60% &mdash; every hour spent on hand-scoring jobs is an hour not spent on succession planning, talent development, or workforce strategy. AI-Augmented Grading shifts grading from transaction to insight. Human-in-the-Loop Grading handles the scoring workflow; LLM Job Description Generation eliminates manual drafting; Competency Extraction from Process Docs automates the discovery of what jobs actually require. The target: grading becomes a strategic input to talent decisions, not an administrative cost center. When pitching the system to CFO, frame it as operational liberation &mdash; not compliance overhead.</p>
+        </div>
+
+        <div class="pattern-block">
+          <h4>The Kappa Gate &mdash; 2-4 weeks pilot; 30 min. analysis</h4>
+          <p>Before deploying AI-assisted grading at scale, run a pilot. Have multiple human raters independently score the same set of jobs. Compute Cohen's kappa for inter-rater reliability. Then have the AI score the same jobs. Compute human-AI agreement. The pilot proceeds to full deployment only if kappa exceeds an agreed threshold (commonly 0.60 for substantial agreement, 0.80 for strong agreement). The kappa score from this pilot becomes compliance evidence under EUPTD art. 4's reproducibility requirement and under AI Act deployer obligations for performance monitoring.</p>
+        </div>
+      </section>
+
+      <hr>
